@@ -1,0 +1,18 @@
+{
+  "name": "webautomation-playwright",
+  "version": "1.0.0",
+  "description": "SelfDrive web automation framework - Playwright + Cucumber (JavaScript)",
+  "private": true,
+  "scripts": {
+    "test": "cucumber-js --config src/test/runners/TestRunner.js",
+    "test:dry": "cucumber-js --config src/test/runners/TestRunner.js --dry-run",
+    "browsers": "playwright install"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.63.0"
+  }
+}
